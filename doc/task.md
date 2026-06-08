@@ -1,0 +1,27 @@
+- `[x]` 1. Setup Lingkungan & Dependensi
+  - `[x]` Install Tailwind, Framer Motion, Zustand, Lucide React, Supabase
+  - `[x]` Configure Tailwind & PostCSS
+  - `[x]` Setup src/index.css
+- `[x]` 2. Struktur Dasar & Konstanta
+  - `[x]` src/constants/hijaiyah.ts
+  - `[x]` src/constants/surah.ts
+  - `[x]` src/constants/doa.ts
+- `[x]` 3. Komponen UI (Atomic & Modern)
+  - `[x]` src/components/ui/Button.tsx
+  - `[x]` src/components/ui/Card.tsx
+  - `[x]` src/components/ui/Badge.tsx
+  - `[x]` src/components/ui/ProgressBar.tsx
+  - `[x]` src/components/layout/Navbar.tsx
+  - `[x]` src/components/layout/Sidebar.tsx
+  - `[x]` src/components/layout/PageWrapper.tsx
+- `[x]` 4. Halaman & Routing
+  - `[x]` src/pages/santri/DashboardSantri.tsx
+  - `[x]` src/pages/santri/ModulHijaiyah.tsx
+  - `[x]` src/router.tsx
+  - `[x]` src/App.tsx
+  - `[x]` src/main.tsx
+- `[x]` 5. Komponen Agen AI (Ustadz Zaki)
+  - `[x]` src/components/agent/ChatWindow.tsx
+  - `[x]` src/components/agent/ChatMessage.tsx
+  - `[x]` src/components/agent/ChatInput.tsx
+- `[x]` 6. Pembuatan Markdown Akhir (Walkthrough)
